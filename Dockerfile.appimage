@@ -64,9 +64,9 @@ RUN cd k7s-frontend && pnpm install --frozen-lockfile && pnpm build \
 
 # ── 将 git 依赖替换为本地路径 ──
 RUN cd k7s-desktop && \
-    sed -i 's|k7s-deps = { git = "https://github.com/yi-nology/k7s-deps.git" }|k7s-deps = { path = "../k7s-deps" }|' Cargo.toml && \
-    sed -i 's|k7s-core = { git = "https://github.com/yi-nology/k7s-core.git", features = \["tauri"\] }|k7s-core = { path = "../k7s-core", features = ["tauri"] }|' Cargo.toml && \
-    sed -i 's|k7s-server = { git = "https://github.com/yi-nology/k7s-server.git" }|k7s-server = { path = "../k7s-server" }|' Cargo.toml
+    sed -i 's|k7s-deps = { git = "https://github.com/kube-mate/k7s-deps.git" }|k7s-deps = { path = "../k7s-deps" }|' Cargo.toml && \
+    sed -i 's|k7s-core = { git = "https://github.com/kube-mate/k7s-core.git", features = \["tauri"\] }|k7s-core = { path = "../k7s-core", features = ["tauri"] }|' Cargo.toml && \
+    sed -i 's|k7s-server = { git = "https://github.com/kube-mate/k7s-server.git" }|k7s-server = { path = "../k7s-server" }|' Cargo.toml
 
 # ── 确保 dist 在正确位置 (tauri.conf.json 的 frontendDist: "../dist") ──
 RUN mkdir -p /build/k7s-desktop/../dist && cp -r /build/dist/* /build/k7s-desktop/../dist/

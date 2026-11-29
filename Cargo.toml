@@ -29,10 +29,10 @@ tauri-plugin-dialog = "2"
 tauri-plugin-window-state = "2"
 
 # --- Shared crates (git deps; the monorepo root [patch] redirects to local) ---
-k7s-deps = { git = "https://github.com/yi-nology/k7s-deps.git" }
-k7s-core = { git = "https://github.com/yi-nology/k7s-core.git", features = ["tauri"] }
-k7s-commands = { git = "https://github.com/yi-nology/k7s-commands.git" }
-k7s-server = { git = "https://github.com/yi-nology/k7s-server.git" }
+k7s-deps = { git = "https://github.com/kube-mate/k7s-deps.git" }
+k7s-core = { git = "https://github.com/kube-mate/k7s-core.git", features = ["tauri"] }
+k7s-commands = { git = "https://github.com/kube-mate/k7s-commands.git" }
+k7s-server = { git = "https://github.com/kube-mate/k7s-server.git" }
 
 # --- Proc-macro dependencies (must be in extern prelude) ---
 serde = { version = "1", features = ["derive"] }

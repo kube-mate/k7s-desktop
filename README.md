@@ -1,6 +1,6 @@
 # k7s-desktop
 
-Tauri desktop shell for [k7s](https://github.com/yi-nology/k7s) — a Lens-style Kubernetes visual monitor.
+Tauri desktop shell for [k7s](https://github.com/kube-mate/k7s) — a Lens-style Kubernetes visual monitor.
 
 ## Overview
 
@@ -34,6 +34,6 @@ pnpm tauri build
 
 ## Related Repos
 
-- [k7s](https://github.com/yi-nology/k7s) — monorepo (original)
-- [k7s-frontend](https://github.com/yi-nology/k7s-frontend) — React frontend
-- [k7s-core](https://github.com/yi-nology/k7s-core) — shared Rust core library
+- [k7s](https://github.com/kube-mate/k7s) — monorepo (original)
+- [k7s-frontend](https://github.com/kube-mate/k7s-frontend) — React frontend
+- [k7s-core](https://github.com/kube-mate/k7s-core) — shared Rust core library
